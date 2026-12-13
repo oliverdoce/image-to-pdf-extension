@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Images to PDF",
+  "version": "1.0",
+  "description": "Convert all images on a webpage to PDF",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Images → PDF"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
